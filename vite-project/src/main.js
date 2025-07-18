@@ -1,12 +1,12 @@
 const input = document.getElementById("search_term");
 const searchButton = document.getElementById("searchButton");
-const results = document.getElementById("results");
+const results = document.querySelector(".content");
 
 searchButton.addEventListener("click", (event) => {
   event.preventDefault();
   console.log(input.value);
   results.style.display = "flex";
-  document.getElementById("search_query").textContent = input.value;
+  document.getElementById("span").textContent = input.value;
 
   if (input.value.lenght < 1) {
     return;
@@ -15,11 +15,11 @@ searchButton.addEventListener("click", (event) => {
     .then((response) => response.json())
     .then((shows) => {
       console.log(shows);
-      resultsZone.innerHTMML = "";
-      for (let i = 0; i < shows.lenght; i++) {
-        const show = show[i].show;
+      results.innerHTML = "";
+      for (let i = 0; i < shows.length; i++) {
+        const show = shows[i].show;
 
-        resultsZone.innerHTMML = `<section class="content">
+        results.innerHTML = `
       <div class="serie">
         <div class="details">
           <h2 class="red-font">$(show.name)</h2>
@@ -91,8 +91,13 @@ searchButton.addEventListener("click", (event) => {
         <div class="ensavoirplus">
           <a class="red-btn2" href="show.html">En savoir plus</a>
         </div>
-      </div>
-    </section> `;
+      </div>`;
+      fetch(`https://api.tvmaze.com/search/shows/$(show.id)/episodes`)
+      then.((response) => response.json())
+      then.((episodes) => {
+        const nbEpisodes = episoodes.length;
+        
+      }
       }
     });
 });

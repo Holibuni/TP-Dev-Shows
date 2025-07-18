@@ -6,11 +6,13 @@
 
 body {
   width: 100vw;
-  /* height: 100vh; */
+  height: 100vh;
   background: linear-gradient(210deg, #121212 21.96%, #343434 116.77%);
   padding: 100px;
-  gap: 46px;
   overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 46px;
 }
 
 .hero {
@@ -38,6 +40,14 @@ hr {
   width: 50%;
   height: 3px;
   background: #fff;
+}
+
+.hr-h4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 46px;
 }
 
 .content {
