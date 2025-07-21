@@ -6,12 +6,21 @@ h1 {
   width: 526px;
   color: #fff;
   text-align: center;
-  font-size: 18px;
-  font-weight: 400;
   letter-spacing: 0.6px;
 }
 
+.description {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.details-name {
+  font-size: 42px;
+  font-weight: 600;
+}
+
 h2 {
+  color: #fff;
   font-size: 20px;
   font-weight: 700;
 }
@@ -39,8 +48,7 @@ h4 {
 }
 
 p {
-  color: #000;
-
+  color: #ffffff;
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
@@ -83,7 +91,7 @@ input {
 .red-btn2 {
   display: inline-flex;
   padding: 5px 12px;
-  width: 128px;
+  /* width: 128px; */
   justify-content: center;
   align-items: center;
   gap: 10px;
@@ -120,4 +128,18 @@ input {
   text-align: center;
   font-size: 13px;
   font-weight: 700;
+}
+
+.white-btn-show {
+  display: inline-block;
+  padding: 3px 6px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 15px;
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 400;
 }
